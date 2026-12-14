@@ -1,35 +1,15 @@
 # pedromunozlopez86.github.io
 
-Sitio estático sencillo para la página de usuario de GitHub Pages de **Pedro Muñoz López**.
+Portafolio ejecutivo y técnico de **Pedro Muñoz López** — Senior Technical Lead & Engineering Manager.
 
-## Archivos principales
+## Estructura del proyecto
 
-- `index.html`: estructura y contenido del sitio
-- `styles.css`: estilos responsive del portafolio
-- `README.md`: documentación básica del proyecto y publicación
+- `index.html`: Portafolio bilingüe (ES/EN) con casos de estudio arquitectónicos, métricas de impacto, trayectoria ejecutiva y matriz de competencias.
+- `styles.css`: Sistema de diseño oscuro de alto contraste, responsive, accesible y optimizado para rendimiento sin dependencias de build.
+- `README.md`: Documentación de estructura y despliegue en GitHub Pages.
 
-## Cómo editar el contenido
+## Despliegue en GitHub Pages
 
-1. Abre `index.html`.
-2. Actualiza textos, enlaces o secciones según lo necesites.
-3. Si quieres ajustar colores, espaciados o layout, edita `styles.css`.
-4. Guarda los cambios y súbelos a la rama `main` para publicarlos en GitHub Pages.
-
-## Cómo publicar en GitHub Pages
-
-1. Ve a **Settings > Pages** en el repositorio.
-2. En **Build and deployment**, selecciona **Deploy from a branch**.
-3. En **Branch**, elige `main` y la carpeta `/ (root)`.
-4. Guarda la configuración.
-
-## URL final esperada
-
-https://pedromunozlopez86.github.io/
-
-## Si el repositorio no existe todavía
-
-En https://github.com/new crea el repositorio con estos campos:
-
-- **Repository name:** `pedromunozlopez86.github.io`
-- **Visibility:** `Public`
-- **Add README:** opcional
+1. Sube `index.html`, `styles.css` y `README.md` a la raíz de la rama `main` en `pedromunozlopez86/pedromunozlopez86.github.io`.
+2. Verifica en **Settings > Pages** que la fuente esté configurada en **Deploy from a branch** (`main` / `/ (root)`).
+3. El sitio quedará publicado en `https://pedromunozlopez86.github.io/`.

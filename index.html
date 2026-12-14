@@ -5,105 +5,509 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta
       name="description"
-      content="Portafolio profesional de Pedro Muñoz López, desarrollador web."
+      content="Portafolio ejecutivo y técnico de Pedro Muñoz López — Senior Technical Lead & Engineering Manager especializado en arquitecturas Cloud-Native, EDA, Go, NestJS y AI-Driven Engineering."
     />
-    <title>Pedro Muñoz López | Desarrollador Web</title>
+    <title>Pedro Muñoz López | Senior Technical Lead &amp; Engineering Manager</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
     <a class="skip-link" href="#contenido">Saltar al contenido</a>
-    <header class="hero">
-      <div class="container hero__content">
-        <p class="eyebrow">Portafolio profesional</p>
-        <h1>Pedro Muñoz López</h1>
-        <p class="hero__title">Desarrollador Web</p>
-        <p class="hero__description">
-          Creo experiencias web accesibles, rápidas y mantenibles, con foco en
-          producto, rendimiento y buenas prácticas de desarrollo.
-        </p>
-        <nav class="hero__actions" aria-label="Accesos principales">
-          <a class="button" href="#proyectos">Ver proyectos</a>
-          <a class="button button--secondary" href="#contacto">Contactar</a>
+
+    <header class="topbar">
+      <div class="container topbar__inner">
+        <a class="brand" href="#inicio" aria-label="Inicio Pedro Muñoz López">
+          <span class="brand__dot" aria-hidden="true"></span>
+          <span>pedromunoz.dev</span>
+        </a>
+        <nav class="nav" aria-label="Navegación principal">
+          <a href="#impacto">Impacto</a>
+          <a href="#arquitectura">Casos de Estudio</a>
+          <a href="#trayectoria">Trayectoria</a>
+          <a href="#stack">Stack &amp; IA</a>
+          <a href="#contacto" class="nav__cta">Contactar</a>
         </nav>
+        <div class="lang-switch" role="group" aria-label="Selector de idioma">
+          <button type="button" class="lang-btn is-active" data-lang="es" aria-pressed="true">ES</button>
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+        </div>
       </div>
     </header>
 
     <main id="contenido">
-      <section class="section" id="proyectos" aria-labelledby="proyectos-title">
+      <!-- HERO -->
+      <section class="hero" id="inicio">
+        <div class="container hero__grid">
+          <div class="hero__content">
+            <div class="badge-row">
+              <span class="badge badge--accent" data-i18n="hero.availability">Disponible para roles de Senior Tech Lead &amp; Engineering Manager</span>
+              <span class="badge" data-i18n="hero.location">Santiago, Chile · Remoto / Híbrido LATAM</span>
+            </div>
+            <h1>Pedro Muñoz López</h1>
+            <p class="hero__role" data-i18n="hero.role">
+              Senior Technical Lead &amp; Engineering Manager · Cloud-Native, EDA &amp; AI-Driven Architecture
+            </p>
+            <p class="hero__description" data-i18n="hero.desc">
+              Lidero la modernización de plataformas bancarias, aseguradoras y logísticas de misión crítica.
+              Combino dirección técnica hands-on, gobernanza agnóstica y flujos de ingeniería asistida por IA agéntica
+              para transformar sistemas monolíticos y nativos en arquitecturas distribuidas resilientes.
+            </p>
+            <div class="hero__actions">
+              <a class="button" href="#arquitectura" data-i18n="hero.ctaPrimary">Explorar casos de arquitectura</a>
+              <a class="button button--secondary" href="#contacto" data-i18n="hero.ctaSecondary">Agendar conversación</a>
+              <a
+                class="button button--ghost"
+                href="https://www.linkedin.com/in/pedro-mu%C3%B1oz-l%C3%B3pez"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                LinkedIn ↗
+              </a>
+            </div>
+          </div>
+
+          <aside class="hero__panel" aria-label="Resumen de arquitectura y liderazgo">
+            <div class="terminal-card">
+              <div class="terminal-card__header">
+                <span class="dot dot--red"></span>
+                <span class="dot dot--yellow"></span>
+                <span class="dot dot--green"></span>
+                <span class="terminal-card__title">architecture-profile.yaml</span>
+              </div>
+              <pre class="terminal-card__body"><code><span class="t-key">role:</span> <span class="t-str">"Senior Tech Lead / Engineering Manager"</span>
+<span class="t-key">focus:</span>
+  - <span class="t-str">"Cloud-Native &amp; Distributed Systems"</span>
+  - <span class="t-str">"Event-Driven Architecture (EDA) &amp; DDD"</span>
+  - <span class="t-str">"High-Concurrency BFFs (Go / NestJS)"</span>
+  - <span class="t-str">"Microfrontends &amp; Web Components"</span>
+<span class="t-key">ai_workflow:</span>
+  - <span class="t-str">"Agentic Coding (Copilot Agent / Claude Code)"</span>
+  - <span class="t-str">"Spec-Driven &amp; Eval-Driven Development"</span>
+  - <span class="t-str">"MCP Servers &amp; Automated Governance"</span>
+<span class="t-key">domains:</span> [<span class="t-str">"Banking"</span>, <span class="t-str">"Insurance"</span>, <span class="t-str">"Supply Chain"</span>]</code></pre>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <!-- MÉTRICAS DE IMPACTO -->
+      <section class="metrics" id="impacto" aria-labelledby="impacto-title">
+        <div class="container">
+          <h2 id="impacto-title" class="sr-only" data-i18n="metrics.heading">Impacto medible</h2>
+          <div class="metrics__grid">
+            <article class="metric-card">
+              <p class="metric-card__value">-35%</p>
+              <p class="metric-card__label" data-i18n="metrics.m1">
+                Reducción en tiempos de respuesta mediante persistencia políglota (PostgreSQL/MongoDB) y caching distribuido en Redis sobre GCP.
+              </p>
+            </article>
+            <article class="metric-card">
+              <p class="metric-card__value">8 Roles</p>
+              <p class="metric-card__label" data-i18n="metrics.m2">
+                Internalizados tras estructurar y defender el business case CAPEX/OPEX ante gerencia corporativa en CMPC.
+              </p>
+            </article>
+            <article class="metric-card">
+              <p class="metric-card__value">90 Días</p>
+              <p class="metric-card__label" data-i18n="metrics.m3">
+                Roadmap ejecutivo diseñado para migrar plataformas críticas hacia Microfrontends (React/Vite) y Microservicios (NestJS).
+              </p>
+            </article>
+            <article class="metric-card">
+              <p class="metric-card__value">10+ Años</p>
+              <p class="metric-card__label" data-i18n="metrics.m4">
+                De experiencia liderando operaciones técnicas de misión crítica y desarrollo de software empresarial sin regresiones.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- CASOS DE ESTUDIO / ARQUITECTURA -->
+      <section class="section" id="arquitectura" aria-labelledby="arquitectura-title">
         <div class="container">
           <div class="section__heading">
-            <p class="eyebrow">Trabajo reciente</p>
-            <h2 id="proyectos-title">Proyectos</h2>
+            <p class="eyebrow" data-i18n="cases.eyebrow">Arquitectura &amp; Liderazgo Técnico</p>
+            <h2 id="arquitectura-title" data-i18n="cases.title">Casos de Estudio de Misión Crítica</h2>
+            <p class="section__subtitle" data-i18n="cases.subtitle">
+              Iniciativas empresariales de modernización, alta concurrencia y desacoplamiento de sistemas core.
+            </p>
           </div>
-          <div class="cards" role="list">
-            <article class="card" role="listitem">
-              <h3>Tienda online modular</h3>
-              <p>
-                Desarrollo de una experiencia e-commerce optimizada para móvil,
-                con arquitectura escalable y foco en conversión.
+
+          <div class="cases-grid">
+            <article class="case-card">
+              <div class="case-card__top">
+                <span class="case-card__domain">Banca Digital · Banco Falabella</span>
+                <span class="case-card__year">2026</span>
+              </div>
+              <h3 data-i18n="cases.c1.title">Migración Mobile HOME a Web Components y BFFs en Go</h3>
+              <p data-i18n="cases.c1.desc">
+                Dirección técnica de la célula Mobile HOME conduciendo la transición desde pantallas nativas iOS/Android
+                hacia Web Components modulares con Angular integrados en canales híbridos, respaldados por BFFs de alta
+                concurrencia en Go orquestados con Kong API Gateway y cifrado de payloads de extremo a extremo.
               </p>
+              <ul class="tag-list">
+                <li>Go (Golang)</li>
+                <li>Angular Web Components</li>
+                <li>Kong API Gateway</li>
+                <li>Payload Encryption</li>
+                <li>Datadog APM</li>
+              </ul>
             </article>
-            <article class="card" role="listitem">
-              <h3>Panel analítico interno</h3>
-              <p>
-                Dashboard accesible para seguimiento de métricas clave, pensado
-                para equipos de producto y negocio.
+
+            <article class="case-card">
+              <div class="case-card__top">
+                <span class="case-card__domain">Logística Global · CMPC</span>
+                <span class="case-card__year">2025 – 2026</span>
+              </div>
+              <h3 data-i18n="cases.c2.title">Ecosistema Naviero Event-Driven (Shippeo &amp; Fiberplace)</h3>
+              <p data-i18n="cases.c2.desc">
+                Arquitectura e integración orientada a eventos sobre Google Cloud Platform conectando tracking naviero
+                global en tiempo real con el core logístico (Fiberplace). Automatización de cálculo portuario de Laytime,
+                aislamiento transaccional en PostgreSQL y gobierno técnico multi-negocio (Maderas y Celulosa).
               </p>
+              <ul class="tag-list">
+                <li>GCP</li>
+                <li>Event-Driven (Pub/Sub)</li>
+                <li>NestJS</li>
+                <li>React / Vite</li>
+                <li>PostgreSQL</li>
+              </ul>
             </article>
-            <article class="card" role="listitem">
-              <h3>Web corporativa internacional</h3>
-              <p>
-                Sitio multidioma con diseño responsive, contenido reusable y
-                rendimiento cuidado para SEO técnico.
+
+            <article class="case-card">
+              <div class="case-card__top">
+                <span class="case-card__domain">Seguros Salud y Vida · Vida Cámara</span>
+                <span class="case-card__year">2024 – 2025</span>
+              </div>
+              <h3 data-i18n="cases.c3.title">Modernización de Core Transaccional Legacy con Kafka &amp; GCP</h3>
+              <p data-i18n="cases.c3.desc">
+                Desacoplamiento progresivo de lógica monolítica Java/SQL hacia microservicios distribuidos en NestJS sobre
+                GCP. Implementación de flujos asíncronos resilientes con Apache Kafka y persistencia políglota
+                (PostgreSQL + MongoDB + Redis) logrando una mejora del 35% en latencia.
               </p>
+              <ul class="tag-list">
+                <li>Apache Kafka</li>
+                <li>NestJS</li>
+                <li>PostgreSQL &amp; MongoDB</li>
+                <li>Redis</li>
+                <li>DDD</li>
+              </ul>
+            </article>
+
+            <article class="case-card">
+              <div class="case-card__top">
+                <span class="case-card__domain">AI-First Engineering · Side Projects &amp; R&amp;D</span>
+                <span class="case-card__year">2026</span>
+              </div>
+              <h3 data-i18n="cases.c4.title">Plataformas Full-Stack &amp; Flujos Spec-Driven con Agentes IA</h3>
+              <p data-i18n="cases.c4.desc">
+                Estandarización de flujos de desarrollo con GitHub Copilot Agent Mode, Claude Code, Gemini CLI y servidores MCP.
+                Construcción de aplicaciones productivas end-to-end con Vue 3 / Nuxt 3, TypeScript, Supabase y arquitecturas
+                de procesamiento con Python y OpenCV.
+              </p>
+              <ul class="tag-list">
+                <li>Spec-Driven Dev</li>
+                <li>MCP Servers</li>
+                <li>Vue 3 / Nuxt 3</li>
+                <li>TypeScript</li>
+                <li>Supabase / Vercel</li>
+              </ul>
             </article>
           </div>
         </div>
       </section>
 
-      <section class="section section--alt" id="sobre-mi" aria-labelledby="sobre-mi-title">
-        <div class="container narrow">
+      <!-- TRAYECTORIA -->
+      <section class="section section--alt" id="trayectoria" aria-labelledby="trayectoria-title">
+        <div class="container">
           <div class="section__heading">
-            <p class="eyebrow">Perfil</p>
-            <h2 id="sobre-mi-title">Sobre mí</h2>
+            <p class="eyebrow" data-i18n="exp.eyebrow">Experiencia &amp; Liderazgo</p>
+            <h2 id="trayectoria-title" data-i18n="exp.title">Trayectoria Profesional</h2>
           </div>
-          <p>
-            Me especializo en construir interfaces claras y mantenibles,
-            colaborando con equipos para transformar requisitos en productos web
-            de calidad. Disfruto trabajando con HTML, CSS y JavaScript, cuidando
-            tanto la experiencia de usuario como la base técnica del proyecto.
-          </p>
+
+          <div class="timeline">
+            <article class="timeline-item">
+              <div class="timeline-item__meta">
+                <span class="timeline-item__date">Sep 2026 – Presente</span>
+                <span class="timeline-item__company">Banco Falabella (vía CodersLab)</span>
+              </div>
+              <div class="timeline-item__body">
+                <h3>Senior Technical Lead — Célula Mobile HOME</h3>
+                <p data-i18n="exp.e1">
+                  Liderazgo técnico de arquitectura híbrida Mobile-to-Web (Angular Web Components), diseño de BFFs de alta
+                  concurrencia en Go sobre Kong API Gateway, gobernanza de seguridad/observabilidad y adopción de flujos con
+                  agentes de IA y servidores MCP.
+                </p>
+              </div>
+            </article>
+
+            <article class="timeline-item">
+              <div class="timeline-item__meta">
+                <span class="timeline-item__date">Nov 2025 – Jul 2026</span>
+                <span class="timeline-item__company">CMPC (vía Zenta Group)</span>
+              </div>
+              <div class="timeline-item__body">
+                <h3>Senior Technical Lead — Operaciones Logísticas (Maderas &amp; Celulosa)</h3>
+                <p data-i18n="exp.e2">
+                  Diseño de arquitectura Event-Driven en GCP para integración naviera (Shippeo/Fiberplace), automatización
+                  portuaria de Laytime, roadmap ejecutivo de 90 días hacia Microfrontends/NestJS y defensa de business case
+                  para la internalización de 8 ingenieros.
+                </p>
+              </div>
+            </article>
+
+            <article class="timeline-item">
+              <div class="timeline-item__meta">
+                <span class="timeline-item__date">Mar 2024 – Nov 2025</span>
+                <span class="timeline-item__company">Vida Cámara (vía Muruna)</span>
+              </div>
+              <div class="timeline-item__body">
+                <h3>Senior Software Engineer / Technical Lead — Modernización Core</h3>
+                <p data-i18n="exp.e3">
+                  Migración de core transaccional Java/SQL hacia microservicios en NestJS sobre GCP, mensajería asíncrona con
+                  Apache Kafka y optimización de persistencia políglota con Redis (-35% latencia).
+                </p>
+              </div>
+            </article>
+
+            <article class="timeline-item">
+              <div class="timeline-item__meta">
+                <span class="timeline-item__date">Oct 2021 – Mar 2024</span>
+                <span class="timeline-item__company">Pegasus Chile</span>
+              </div>
+              <div class="timeline-item__body">
+                <h3>Líder Técnico Frontend &amp; Desarrollador Full Stack</h3>
+                <p data-i18n="exp.e4">
+                  Dirección técnica de plataformas web de alto tráfico con Vue.js 3, React y TypeScript, junto con el
+                  desarrollo de APIs y microservicios seguros en NestJS y mentoría continua de equipos.
+                </p>
+              </div>
+            </article>
+
+            <article class="timeline-item">
+              <div class="timeline-item__meta">
+                <span class="timeline-item__date">2011 – 2021</span>
+                <span class="timeline-item__company">Cubo Comms · Eventime / Magix</span>
+              </div>
+              <div class="timeline-item__body">
+                <h3>Desarrollador Frontend &amp; Coordinador de Operaciones Técnicas</h3>
+                <p data-i18n="exp.e5">
+                  Desarrollo de plataformas E-Learning en 2021 precedido por 10 años liderando operaciones técnicas de misión
+                  crítica en terreno bajo estándares de cero fallos.
+                </p>
+              </div>
+            </article>
+          </div>
         </div>
       </section>
 
-      <section class="section" id="contacto" aria-labelledby="contacto-title">
-        <div class="container narrow">
+      <!-- STACK & FORMACIÓN -->
+      <section class="section" id="stack" aria-labelledby="stack-title">
+        <div class="container">
           <div class="section__heading">
-            <p class="eyebrow">Hablemos</p>
-            <h2 id="contacto-title">Contacto</h2>
+            <p class="eyebrow" data-i18n="stack.eyebrow">Capacidades &amp; Credenciales</p>
+            <h2 id="stack-title" data-i18n="stack.title">Matriz Técnica, Liderazgo y Formación</h2>
           </div>
-          <ul class="contact-list">
-            <li>
-              Email:
-              <a href="mailto:pedro.developer86@gmail.com">pedro.developer86@gmail.com</a>
-            </li>
-            <li>
-              GitHub:
-              <a href="https://github.com/pedromunozlopez86">github.com/pedromunozlopez86</a>
-            </li>
-          </ul>
+
+          <div class="stack-grid">
+            <article class="stack-card">
+              <h3 data-i18n="stack.s1">Liderazgo &amp; Estrategia</h3>
+              <ul>
+                <li>Engineering Management &amp; Tech Lead Hands-On</li>
+                <li>Orquestación Cross-Cell &amp; Gobierno Agnóstico</li>
+                <li>Business Cases (CAPEX/OPEX) &amp; Internalización</li>
+                <li>Gestión de Deuda Técnica, SLOs &amp; Delivery Ágil</li>
+              </ul>
+            </article>
+
+            <article class="stack-card">
+              <h3 data-i18n="stack.s2">Arquitectura &amp; Backend</h3>
+              <ul>
+                <li>EDA, Domain-Driven Design (DDD) &amp; MACH</li>
+                <li>Go (Golang), NestJS, Node.js &amp; TypeScript</li>
+                <li>Kong API Gateway &amp; Cifrado de Payloads</li>
+                <li>APIs RESTful, GraphQL &amp; Microservicios</li>
+              </ul>
+            </article>
+
+            <article class="stack-card">
+              <h3 data-i18n="stack.s3">Cloud, Eventos &amp; Datos</h3>
+              <ul>
+                <li>Google Cloud Platform (GKE, Cloud Run, Pub/Sub)</li>
+                <li>Apache Kafka, Docker &amp; Observabilidad (Datadog)</li>
+                <li>PostgreSQL, MongoDB &amp; Redis (Caching Distribuido)</li>
+                <li>Aislamiento Transaccional &amp; Alta Disponibilidad</li>
+              </ul>
+            </article>
+
+            <article class="stack-card">
+              <h3 data-i18n="stack.s4">Frontend &amp; AI Engineering</h3>
+              <ul>
+                <li>Microfrontends &amp; Web Components (Angular, React, Vue 3)</li>
+                <li>GitHub Copilot Agent Mode, Claude Code &amp; Gemini CLI</li>
+                <li>Servidores MCP &amp; Orquestación Multi-Agente</li>
+                <li>Spec-Driven &amp; Eval-Driven Development</li>
+              </ul>
+            </article>
+          </div>
+
+          <div class="credentials">
+            <div class="credential-box">
+              <h3 data-i18n="edu.title">Educación Superior</h3>
+              <ul>
+                <li><strong>Ingeniería en Computación e Informática</strong> — Universidad Gabriela Mistral (Titulado)</li>
+                <li><strong>Ingeniería en Sonido y Producción</strong> — Universidad de Las Américas (Egresado)</li>
+              </ul>
+            </div>
+            <div class="credential-box">
+              <h3 data-i18n="cert.title">Certificaciones &amp; Idiomas</h3>
+              <ul>
+                <li>Deploy Kubernetes Applications on Google Cloud (GKE) &amp; Serverless Apps on Cloud Run</li>
+                <li>Scrum Foundation Professional Certificate (SFPC) · Oracle DB Foundations · NestJS Escalable</li>
+                <li><strong>Idiomas:</strong> Español (Nativo) · Inglés Profesional (B2 Técnico)</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CONTACTO -->
+      <section class="section section--alt" id="contacto" aria-labelledby="contacto-title">
+        <div class="container contact-box">
+          <div>
+            <p class="eyebrow" data-i18n="contact.eyebrow">Conectemos</p>
+            <h2 id="contacto-title" data-i18n="contact.title">¿Buscas liderazgo técnico para escalar tu plataforma?</h2>
+            <p class="contact-box__desc" data-i18n="contact.desc">
+              Abierto a conversar sobre roles de Senior Technical Lead, Engineering Manager o arquitectura de soluciones en
+              banca, fintech, logística y plataformas AI-first en Chile o remoto LATAM.
+            </p>
+          </div>
+          <div class="contact-box__links">
+            <a class="contact-link" href="mailto:pedro.munozlopez@icloud.com">
+              <span class="contact-link__label">Email directo</span>
+              <span class="contact-link__value">pedro.munozlopez@icloud.com</span>
+            </a>
+            <a
+              class="contact-link"
+              href="https://www.linkedin.com/in/pedro-mu%C3%B1oz-l%C3%B3pez"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <span class="contact-link__label">LinkedIn</span>
+              <span class="contact-link__value">linkedin.com/in/pedro-muñoz-lópez ↗</span>
+            </a>
+            <a
+              class="contact-link"
+              href="https://github.com/pedromunozlopez86"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <span class="contact-link__label">GitHub</span>
+              <span class="contact-link__value">github.com/pedromunozlopez86 ↗</span>
+            </a>
+          </div>
         </div>
       </section>
     </main>
 
     <footer class="footer">
-      <div class="container">
-        <p>&copy; <span id="current-year">2026</span> Pedro Muñoz López. Todos los derechos reservados.</p>
+      <div class="container footer__inner">
+        <p>&copy; <span id="current-year">2026</span> Pedro Muñoz López · Santiago, Chile.</p>
+        <p class="footer__note" data-i18n="footer.note">Arquitectura limpia, entrega continua y liderazgo pragmático.</p>
       </div>
     </footer>
 
     <script>
       document.getElementById("current-year").textContent = new Date().getFullYear();
+
+      const translations = {
+        en: {
+          "hero.availability": "Open to Senior Tech Lead & Engineering Manager roles",
+          "hero.location": "Santiago, Chile · Remote / Hybrid LATAM",
+          "hero.role": "Senior Technical Lead & Engineering Manager · Cloud-Native, EDA & AI-Driven Architecture",
+          "hero.desc":
+            "I lead the modernization of mission-critical banking, insurance, and logistics platforms. Combining hands-on technical direction, vendor-agnostic governance, and agentic AI workflows to transform monolithic and native systems into resilient distributed architectures.",
+          "hero.ctaPrimary": "Explore architecture case studies",
+          "hero.ctaSecondary": "Schedule a conversation",
+          "metrics.heading": "Measurable Impact",
+          "metrics.m1":
+            "Response time reduction through polyglot persistence (PostgreSQL/MongoDB) and distributed Redis caching on GCP.",
+          "metrics.m2":
+            "Engineering roles internalized after building and defending a CAPEX/OPEX business case before executive leadership at CMPC.",
+          "metrics.m3":
+            "Executive roadmap designed to transition critical platforms toward Microfrontends (React/Vite) and Microservices (NestJS).",
+          "metrics.m4":
+            "Years leading mission-critical technical operations and enterprise software delivery with zero-regression standards.",
+          "cases.eyebrow": "Architecture & Technical Leadership",
+          "cases.title": "Mission-Critical Case Studies",
+          "cases.subtitle":
+            "Enterprise modernization, high-concurrency BFFs, and core system decoupling initiatives.",
+          "cases.c1.title": "Mobile HOME Migration to Web Components & Go BFFs",
+          "cases.c1.desc":
+            "Technical direction of the Mobile HOME squad leading the transition from native iOS/Android screens to modular Angular Web Components embedded in hybrid channels, backed by high-concurrency Go BFFs orchestrated via Kong API Gateway with end-to-end payload encryption.",
+          "cases.c2.title": "Event-Driven Maritime Ecosystem (Shippeo & Fiberplace)",
+          "cases.c2.desc":
+            "Event-driven architecture and integration on Google Cloud Platform connecting real-time global vessel tracking with the core logistics platform (Fiberplace). Port Laytime calculation automation, transactional isolation in PostgreSQL, and multi-business technical governance.",
+          "cases.c3.title": "Legacy Transactional Core Modernization with Kafka & GCP",
+          "cases.c3.desc":
+            "Progressive decoupling of monolithic Java/SQL business logic into distributed NestJS microservices on GCP. Resilient asynchronous workflows with Apache Kafka and polyglot persistence (PostgreSQL + MongoDB + Redis) achieving a 35% latency reduction.",
+          "cases.c4.title": "Full-Stack Platforms & Spec-Driven AI Agent Workflows",
+          "cases.c4.desc":
+            "Standardization of engineering workflows with GitHub Copilot Agent Mode, Claude Code, Gemini CLI, and MCP servers. End-to-end delivery of production apps using Vue 3 / Nuxt 3, TypeScript, Supabase, and Python/OpenCV processing pipelines.",
+          "exp.eyebrow": "Experience & Leadership",
+          "exp.title": "Professional Trajectory",
+          "exp.e1":
+            "Technical leadership of Mobile-to-Web hybrid architecture (Angular Web Components), high-concurrency Go BFF design over Kong API Gateway, security/observability governance, and adoption of AI agent workflows and MCP servers.",
+          "exp.e2":
+            "Event-Driven architecture design on GCP for maritime integration (Shippeo/Fiberplace), port Laytime automation, 90-day executive roadmap toward Microfrontends/NestJS, and business case defense to internalize 8 engineering roles.",
+          "exp.e3":
+            "Migration of Java/SQL transactional core to NestJS microservices on GCP, asynchronous messaging with Apache Kafka, and polyglot persistence optimization with Redis (-35% latency).",
+          "exp.e4":
+            "Technical leadership of high-traffic web platforms using Vue.js 3, React, and TypeScript, alongside secure NestJS APIs and continuous team mentorship.",
+          "exp.e5":
+            "E-learning web platform development in 2021 preceded by 10 years leading mission-critical field technical operations under zero-failure standards.",
+          "stack.eyebrow": "Capabilities & Credentials",
+          "stack.title": "Technical Matrix, Leadership & Education",
+          "stack.s1": "Leadership & Strategy",
+          "stack.s2": "Architecture & Backend",
+          "stack.s3": "Cloud, Events & Data",
+          "stack.s4": "Frontend & AI Engineering",
+          "edu.title": "Higher Education",
+          "cert.title": "Certifications & Languages",
+          "contact.eyebrow": "Let's Connect",
+          "contact.title": "Looking for technical leadership to scale your platform?",
+          "contact.desc":
+            "Open to discussing Senior Technical Lead, Engineering Manager, or Solutions Architecture roles across banking, fintech, logistics, and AI-first platforms in Chile or remote LATAM.",
+          "footer.note": "Clean architecture, continuous delivery, and pragmatic leadership."
+        }
+      };
+
+      const defaultTexts = {};
+      document.querySelectorAll("[data-i18n]").forEach((el) => {
+        defaultTexts[el.dataset.i18n] = el.textContent.trim();
+      });
+
+      document.querySelectorAll(".lang-btn").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const lang = btn.dataset.lang;
+          document.documentElement.lang = lang;
+          document.querySelectorAll(".lang-btn").forEach((b) => {
+            const active = b.dataset.lang === lang;
+            b.classList.toggle("is-active", active);
+            b.setAttribute("aria-pressed", String(active));
+          });
+          document.querySelectorAll("[data-i18n]").forEach((el) => {
+            const key = el.dataset.i18n;
+            el.textContent = lang === "en" && translations.en[key] ? translations.en[key] : defaultTexts[key];
+          });
+        });
+      });
     </script>
   </body>
 </html>
